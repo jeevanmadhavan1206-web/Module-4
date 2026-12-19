@@ -30,9 +30,19 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+```my_dict = {'b': 'banana', 'a': 'apple', 'c': 'cherry'}
 
+# Sort keys
+print("Keys in alphabetical order:")
+print(sorted(my_dict.keys()))
+
+# Sort values
+print("Values in alphabetical order:")
+print(sorted(my_dict.values()))
+```
 ## Sample Output
+
+<img width="357" height="136" alt="image" src="https://github.com/user-attachments/assets/792650c2-64e2-488f-bb94-054460c5c70e" />
 
 ## Result
 
